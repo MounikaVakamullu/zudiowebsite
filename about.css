@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    width: 100%;
+    height: 40px;
+    background-color: black;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+nav .primary {
+    color: white;
+    text-align: center;
+    text-transform: uppercase;
+    padding-top: 10px;
+    font-size: 10px;
+}
+
+.one {
+    height: 100px;
+    width: 100%;
+    display: grid;
+    place-items: center;
+}
+
+.secondary {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 9px;
+    background-color: #fdfdfd;
+}
+
+.two {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 20px;
+    padding: 10px 0;
+}
+
+.two a {
+    text-decoration: none;
+    color: #141414;
+    font-size: 1.1rem;
+}
+
+.two a:hover {
+    text-decoration: underline;
+}
+
+.about {
+    min-height: 100vh;
+    width: 90%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 80px auto 20px;
+    gap: 20px;
+    padding: 20px;
+}
+
+.about-image {
+    flex: 1 1 300px;
+    max-width: 400px;
+    border-radius: 20px;
+}
+
+.about-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+.about-data {
+    flex: 1 1 300px;
+    max-width: 500px;
+    padding: 20px;
+    text-align: left;
+}
+
+.about-data h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.about-data p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.purchase {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    width: 90%;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.purchase img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.footer { 
+    width: 100%;
+    background-color: black;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 40px;
+    place-items: center;
+}
+
+.footer h5,
+.footer h4,
+.footer h6 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.footer p, .footer a {
+    color: rgba(255, 255, 255, 0.822);
+    font-size: 0.9rem;  
+    margin-bottom: 10px; 
+}
+
+@media (max-width: 768px) {
+    .about {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-data {
+        text-align: center;
+    }
+}

@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+}
+
+header {
+    width: 100%;
+    background-color: black;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+nav .primary {
+    color: white;
+    text-align: center;
+    padding: 8px 0;
+    font-size: 14px;
+}
+
+.secondary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fdfdfd;
+    padding: 10px 20px;
+}
+
+.secondary .one h1 {
+    font-size: 1.3rem;
+    color: black;
+}
+
+.secondary .two a {
+    text-decoration: none;
+    color: rgb(20, 20, 20);
+    margin-left: 20px;
+    font-size: 1rem;
+}
+
+.secondary .two a:hover {
+    text-decoration: underline;
+}
+
+.policy {
+    width: 90%;
+    max-width: 900px;
+    margin: 140px auto 50px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.policy h1 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.policy h2 {
+    font-size: 1.5rem;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.policy p {
+    font-size: 1rem;
+    margin-bottom: 15px;
+    line-height: 1.6;
+    color: #555;
+}
+
+.policy ul {
+    list-style: disc inside;
+    margin-bottom: 15px;
+}
+
+.policy ul li {
+    margin-bottom: 10px;
+}
+
+.policy a {
+    color: black;
+    text-decoration: underline;
+}
+
+.footer {
+    background-color: black;
+    color: white;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 40px 20px;
+    text-align: left;
+    margin-top: 50px;
+}
+
+.footer h4,
+.footer h5,
+.footer h6,
+.footer p,
+.footer a {
+    color: white;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+}
+
+.footer a {
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+@media screen and (max-width: 992px) {
+    .secondary {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .secondary .two a {
+        margin-left: 0;
+        margin-top: 5px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .secondary .one h1 {
+        font-size: 1rem;
+    }
+    .secondary .two a {
+        font-size: 0.9rem;
+    }
+    .policy {
+        margin: 120px 10px 50px 10px;
+        padding: 15px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .policy h1 {
+        font-size: 1.5rem;
+    }
+    .policy h2 {
+        font-size: 1.2rem;
+    }
+    .policy p,
+    .policy ul li {
+        font-size: 0.95rem;
+    }
+}
